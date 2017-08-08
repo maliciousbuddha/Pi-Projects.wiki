@@ -9,11 +9,11 @@ In this tutorial I will be walking you through how to make a Raspberry Pi Home M
 ![Step 1](https://user-images.githubusercontent.com/28595088/29092230-a3e27f64-7c53-11e7-9713-09c55c069aaf.PNG)
 
 3. Next select what version you want to install. *NOTE* if you're unfamiliar with the different version just choose the latest option.
-![Step 2]https://user-images.githubusercontent.com/28595088/29092245-b9a16b8a-7c53-11e7-85b5-965da0787418.PNG
+![Step 2](https://user-images.githubusercontent.com/28595088/29092245-b9a16b8a-7c53-11e7-85b5-965da0787418.PNG)
 
 4. Now select what installation medium we are using. Select SD card and hit the arrow.
 
-![Step 3]https://user-images.githubusercontent.com/28595088/29092247-bd6fb3f2-7c53-11e7-9e5e-d5a3a0d097f1.PNG
+![Step 3](https://user-images.githubusercontent.com/28595088/29092247-bd6fb3f2-7c53-11e7-9e5e-d5a3a0d097f1.PNG)
 
 5. Next it will ask you for wired or wireless internet. I chose wireless for this example. It will take you to another screen that allows for you to enter your SSID and password. Enter them and hit the arrow.
 
